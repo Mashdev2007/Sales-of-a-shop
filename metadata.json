@@ -1,0 +1,6 @@
+{
+  "name": "SalesIQ",
+  "description": "Modern SaaS Sales Analytics & Business Intelligence Dashboard inspired by Power BI with interactive visualizations, dynamic filtering, Excel/CSV import, and data-driven business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
